@@ -1,0 +1,91 @@
+DSA = Data Structures and Algorithms
+
+It is a core subject in programming used to store, organize, and process data efficiently.
+
+1. Data Structures
+
+A data structure is a way of organizing data.
+
+Examples:
+
+Array → [10, 20, 30]
+Linked List → Nodes connected by pointers
+Stack → Last In First Out (LIFO)
+Queue → First In First Out (FIFO)
+Tree → Hierarchical structure
+Graph → Network of connected nodes
+Hash Table (Dictionary) → Key-Value pairs
+
+2. Algorithms
+
+An algorithm is a step-by-step procedure to solve a problem.
+
+Examples:
+
+Searching
+Linear Search
+Binary Search
+Sorting
+Bubble Sort
+Selection Sort
+Merge Sort
+Quick Sort
+Traversal
+DFS (Depth First Search)
+BFS (Breadth First Search)
+
+Why Learn DSA?
+
+Improves problem-solving skills
+Helps crack coding interviews
+Makes programs faster and more efficient
+Important for software development and competitive programming
+
+DSA Roadmap for (Python)
+============================
+
+Arrays & Strings -- append,pop,insert,remove
+
+Time Complexity (Big O)
+
+Complexity	Name	ExampleO(1)	Constant	Accessing arr[0]
+O(log n)	Logarithmic	Binary Search
+O(n)	Linear	Traversing a list
+O(n log n)	Linearithmic	Merge Sort
+O(n²)	Quadratic	Nested loops
+O(2ⁿ)	Exponential	Recursive Fibonacci
+O(n!)	Factorial	Traveling Salesman (Brute Force)
+
+Linked List 
+ 1. Single -- data|next  - forward direction only - last node null
+ 2. Doubly -- data|prev|next - forward and backward - last node null
+ 3. Circular -- circular forward - last node connected to front node
+
+Stack - push,pop,peek-(top),isempty,isfull -- LILO - inserted at end and end node id deleted 1st. 
+  1. parathasis balancing
+
+Queue - enqueue,dequeue,peek-(fr,isempty,isfull -- added from rare side & front node is deleted 1st - FIFO.
+  1. circular queue - rear == front
+  2. dequeue - direct inbuild method for queue - popleft,pop,push,pushleft
+  3. simple queue - FIFO
+  4. priority queue - by priority -heapq is used -- min head - parent <= child
+
+Hashing (Dictionary, Set)
+ ==> hashing is used to store & retrive the elements based upon the key and its index
+ ==> key --> hash function --> index --> store/retrieve
+ ==> hash function --> key % size
+ ==> checking --> stores keys like of list of elements in the form of list -- [[1,2],[3],[],[5]] -- based on the index -- finding using hash function
+ ==> open addressing --> linear prob -- inserts at the new slot if existing index slot is full by increasing the index number.
+
+Recursion
+
+Tree
+
+BST
+
+Heap
+
+Graph
+Sorting Algorithms
+Searching Algorithms
+Dynamic Programming

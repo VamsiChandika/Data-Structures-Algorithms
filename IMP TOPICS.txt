@@ -1,0 +1,104 @@
+Tier 1: Must Master (Highest Priority)
+1. Arrays ⭐⭐⭐⭐⭐
+
+Learn:
+
+Largest/Second Largest
+Move Zeros
+Remove Duplicates
+Rotate Array
+Two Sum
+Missing Number
+Kadane's Algorithm
+Prefix Sum
+2. Strings ⭐⭐⭐⭐⭐
+
+Learn:
+
+Palindrome
+Anagram
+Reverse String
+Character Frequency
+First Non-Repeating Character
+3. Hashing (Dictionary & Set) ⭐⭐⭐⭐⭐
+
+Learn:
+
+Frequency Count
+Duplicate Detection
+Two Sum using HashMap
+Intersection of Arrays
+Character Counting
+4. OOPs ⭐⭐⭐⭐⭐
+
+Learn:
+
+Class & Object
+Constructor
+Inheritance
+Polymorphism
+Encapsulation
+Abstraction
+Method Overriding
+Decorators (basic)
+5. SQL ⭐⭐⭐⭐⭐
+
+Learn:
+
+SELECT
+WHERE
+GROUP BY
+HAVING
+JOINS
+Aggregate Functions
+Primary Key
+Foreign Key
+Index
+Tier 2: Very Important
+6. Linked List ⭐⭐⭐⭐
+Insert
+Delete
+Search
+Reverse Linked List
+Middle Element
+7. Stack ⭐⭐⭐⭐
+Push/Pop
+Balanced Parentheses
+Reverse String
+Next Greater Element
+8. Queue ⭐⭐⭐⭐
+Circular Queue
+Queue using Stack
+Basic Operations
+9. Binary Search ⭐⭐⭐⭐
+Iterative
+Recursive
+First/Last Occurrence
+10. Sorting ⭐⭐⭐⭐
+Bubble Sort
+Selection Sort
+Insertion Sort
+Merge Sort (concept)
+Quick Sort (concept)
+Tier 3: Learn If Time Permits
+11. Recursion ⭐⭐⭐
+12. Trees ⭐⭐
+13. Graphs ⭐
+14. Dynamic Programming ⭐
+If I were in your position today
+
+Since you've already practiced:
+
+Linked Lists ✅
+Circular Linked Lists ✅
+Stacks ✅
+Queues ✅
+
+I'd spend the next few days on:
+
+Arrays
+Hashing
+Strings
+Binary Search
+OOPs
+SQL
